@@ -179,7 +179,7 @@ sauvegardez, puis...
 
 Voilà, vous êtes prêt à lancer le daemon docker !
 
-## Lancer docker et accéder à l'interface de base du framework SAND-for-Universities
+## Lancer docker et accéder à l'interface de base du framework SAND-Global
   
 
 Bon normalement à partir de là, vous devriez être capable de mettre en place la base du framework à l'adresse : [http://my-new-sand-project.dev.local](http://my-new-sand-project.dev.local/) ou tout autre adresse que vous auriez précédemment préférée à celle-ci.
