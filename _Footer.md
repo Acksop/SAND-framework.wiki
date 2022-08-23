@@ -24,6 +24,3 @@ Un systeme REST plus capable de faire ce qui doit être fait, imitant un peu Sli
 //
 Des améliorations au niveau de l'intégration de Bootstrap5.0 : par exemple le système de notification push
 //
-
-//
-Ainsi que d'autres petites choses au niveau des objets de session et des composants de domaine (Composants de domaines qui ne seront accessible que sur RENATER, je garde précieusement ces fichiers...)
