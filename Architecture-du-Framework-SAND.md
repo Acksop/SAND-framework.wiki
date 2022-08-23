@@ -1,4 +1,4 @@
-#Comment est architecturé le framework SAND
+##Comment est architecturé le framework SAND
 
 Ce framework est nommé SAND pour l'acronyme récursif (Simplement [AND et] un Autre Nouveau Dossier),
 
