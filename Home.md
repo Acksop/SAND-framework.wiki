@@ -131,9 +131,20 @@ Sous windows celui-ci se trouve dans `c:\Windows\System32\drivers\etc` et sous L
 
 Allez ! Vous y êtes presque :
 
-Afin de charger toutes les dépendances vous devez avoir `composer` d'installé. Alors déplacez-vous dans le dossier `www/my-new-project-directory`
+Afin de charger toutes les dépendances git. Alors déplacez-vous dans le dossier www/my-new-project-directory
 
 `cd www/my-new-sand-project-directory`
+
+et lancer la commande
+````
+   composer update
+   git submodule init
+   git submodule update
+````
+
+Bon et maintenant ? 
+
+Afin de charger toutes les dépendances vous devez avoir `composer` d'installé. Alors déplacez-vous dans le dossier `www/my-new-project-directory`
 
 et lancer la commande `composer update`
 
